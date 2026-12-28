@@ -18,16 +18,16 @@ Don't be shy!
 
 Basic requirements are as follow:
 
-- Always branch from _main._
+- Always branch from _main_.
 - Write commits that are clear, with a short subject line that specifies the
   scope of the commit and what the new code does. And please use the commit body
-  to explain things further. Avoid using any _commit message specs,_ be human
+  to explain things further. Avoid using any _commit message specs_, be human
   and smart and always prioritize communication in commit messages.
 - Format code with [_clangd_'s][clangdweb] formatter. Refer to your editor's
   documentation on how to install the LSP and enable the formatter.
 - Don't bother with rebasing or "clean git history" (see a discussion about this
   [here][gitrant] and [here][gitrant2]). git is smarter than people give it
-  credit, **but:**
+  credit, **but**:
 - Code and commit quality is important. Review the code and make every commit be
   a change that makes sense.
 
